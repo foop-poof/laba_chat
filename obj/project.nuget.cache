@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "ayQwK9bbC14=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Krayn\\laba1\\SimpleChatClient\\SimpleChatClient.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Krayn\\.nuget\\packages\\microsoft.win32.registry\\5.0.0\\microsoft.win32.registry.5.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference Microsoft.Win32.Registry не будет урезано. Рассмотрите возможность удаления этого пакета из зависимостей, так как он, вероятно, не требуется.",
+      "projectPath": "C:\\Users\\Krayn\\laba1\\SimpleChatClient\\SimpleChatClient.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Krayn\\laba1\\SimpleChatClient\\SimpleChatClient.csproj",
+      "libraryId": "Microsoft.Win32.Registry",
+      "targetGraphs": [
+        "net10.0-windows7.0"
+      ]
+    }
+  ]
+}

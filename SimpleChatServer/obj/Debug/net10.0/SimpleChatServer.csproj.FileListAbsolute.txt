@@ -1,0 +1,14 @@
+C:\Users\Krayn\laba1\SimpleChatServer\bin\Debug\net10.0\SimpleChatServer.exe
+C:\Users\Krayn\laba1\SimpleChatServer\bin\Debug\net10.0\SimpleChatServer.deps.json
+C:\Users\Krayn\laba1\SimpleChatServer\bin\Debug\net10.0\SimpleChatServer.runtimeconfig.json
+C:\Users\Krayn\laba1\SimpleChatServer\bin\Debug\net10.0\SimpleChatServer.dll
+C:\Users\Krayn\laba1\SimpleChatServer\bin\Debug\net10.0\SimpleChatServer.pdb
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\SimpleChatServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\SimpleChatServer.AssemblyInfoInputs.cache
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\SimpleChatServer.AssemblyInfo.cs
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\SimpleChatServer.csproj.CoreCompileInputs.cache
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\SimpleChatServer.dll
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\refint\SimpleChatServer.dll
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\SimpleChatServer.pdb
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\SimpleChatServer.genruntimeconfig.cache
+C:\Users\Krayn\laba1\SimpleChatServer\obj\Debug\net10.0\ref\SimpleChatServer.dll
